@@ -1,0 +1,141 @@
+/* ===== RESET BÁSICO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #0f172a;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  margin-bottom: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #3b82f6;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #06b6d4;
+}
+
+/* ===== MAIN ===== */
+main {
+  padding: 2rem 10%;
+}
+
+section {
+  margin-bottom: 4rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+}
+
+section h2 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+}
+
+section img {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 1.5rem auto 0 auto;
+  border-radius: 8px;
+}
+
+/* ===== REFERENCIAS ===== */
+#seccion4 ol {
+  padding-left: 1.5rem;
+}
+
+#seccion4 li {
+  margin-bottom: 1rem;
+}
+
+#seccion4 a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+#seccion4 a:hover {
+  text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ===== ANIMACIÓN SCROLL ===== */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  main {
+    padding: 2rem 5%;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  section {
+    padding: 1.5rem;
+  }
+
+  header h1 {
+    font-size: 1.3rem;
+  }
+}
